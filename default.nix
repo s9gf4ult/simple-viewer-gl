@@ -10,6 +10,7 @@
   freetype,
   libpng,
   libjpeg,
+  openjph,
   libtiff,
   giflib,
   lcms2,
@@ -40,6 +41,7 @@ stdenv.mkDerivation rec {
     freetype
     libpng
     libjpeg
+    openjph
     libtiff
     giflib
     lcms2
